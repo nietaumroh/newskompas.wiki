@@ -1,0 +1,7 @@
+Perbedaan ibadah haji dan umroh selanjutnya adalah rukun ibadah. Rukun ini merupakan penentu sah tidaknya suatu ibadah. Ibadah memiliki rukun yang berjumlah enam yakni niat ihram, wuquf, tawaf, sa`i, tahallu, dan tertib. Keenam rukun ibadah haji harus kamu lakukan secara keseluruhan dan runtut supaya ibadah haji memenuhi keabsahannya. [travel haji plus terbaik jakarta](https://alhijaz-indowisata.com/travel-haji-plus-terbaik-di-jakarta-bersama-alhijaz-indowisata/)
+
+Hal ini berbeda dengan rukun ibadah umroh. Perbedaan tersebut terletak pada tidak adanya wukuf di arafah pada rukun ibadah umroh. Oleh sebab itu, rukun ibadah umroh hanya 5, yakni niat ihram, tawaf, sa`i, tahallul, dan tertib. [biaya haji plus](https://alhijaz-indowisata.com/travel-haji-plus-biaya-haji-khusus-terbaik-terpercaya/)
+
+Nah, itulah beberapa perbedaan ibadah haji dan umroh. Meskipun memiliki perbedaan, kedua ibadah tersebut mempunyai hikmah bagi siapa saja yang melaksanakannya. Jika kamu ingin mendaftarkan diri sebagai jamaah umroh, kamu bisa langsung menghubungi PT. Alhijaz Indowisata.
+
+Travel Haji Umroh Terbaik di Indonesia tersebut sudah memiliki izin resmi dari Kementerian Agama Republik Indonesia dan memiliki akreditasi A. Kamu bisa memilih berbagai paket umroh sesuai kebutuhanmu.
